@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "QuanteecCore"
-  spec.version      = "1.1.1"
+  spec.version      = "1.1.2"
   spec.summary      = "QuanteecCore."
 
   spec.homepage     = "http://google.com"

@@ -20680,7 +20680,7 @@
       "kind": "StringLiteral",
       "offset": 9336,
       "length": 7,
-      "value": "\"1.1.2\""
+      "value": "\"1.1.3\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/PlayerMetrics.swift",
@@ -21833,294 +21833,280 @@
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 6434,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
-      "kind": "IntegerLiteral",
       "offset": 6776,
       "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6780,
+      "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 6823,
+      "offset": 6903,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6907,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 6827,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
-      "kind": "IntegerLiteral",
-      "offset": 6950,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
-      "kind": "IntegerLiteral",
-      "offset": 6954,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
-      "kind": "IntegerLiteral",
-      "offset": 6958,
+      "offset": 6911,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 7027,
+      "offset": 6980,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7099,
+      "offset": 7052,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7103,
+      "offset": 7056,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7180,
+      "offset": 7133,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7366,
+      "offset": 7319,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7404,
+      "offset": 7357,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7438,
+      "offset": 7391,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7498,
+      "offset": 7451,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7546,
+      "offset": 7499,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 7570,
+      "offset": 7523,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 7888,
+      "offset": 7841,
       "length": 8,
       "value": "\"ll-hls\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 7899,
+      "offset": 7852,
       "length": 5,
       "value": "\"hls\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8290,
+      "offset": 8243,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8294,
+      "offset": 8247,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8339,
+      "offset": 8292,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8343,
+      "offset": 8296,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 8463,
+      "offset": 8416,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8786,
+      "offset": 8739,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8829,
+      "offset": 8782,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 9257,
+      "offset": 9210,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 9316,
+      "offset": 9269,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 9333,
+      "offset": 9286,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "BooleanLiteral",
-      "offset": 9730,
+      "offset": 9683,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "BooleanLiteral",
-      "offset": 9924,
+      "offset": 9877,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10089,
+      "offset": 10042,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10124,
+      "offset": 10077,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10160,
+      "offset": 10113,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10195,
+      "offset": 10148,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 10300,
+      "offset": 10253,
       "length": 18,
       "value": "\"AnalyticsMessage\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "StringLiteral",
-      "offset": 10588,
+      "offset": 10541,
       "length": 19,
       "value": "\"LogEntriesMessage\""
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10840,
+      "offset": 10793,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 10974,
+      "offset": 10927,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 11196,
+      "offset": 11149,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 11421,
+      "offset": 11374,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/attilasuto\/Work\/iOS\/Quanteec\/quanteec_iOS_plugin\/core\/QuanteecCore\/Core\/Analytics\/AnalyticsService.swift",
       "kind": "IntegerLiteral",
-      "offset": 19122,
+      "offset": 19028,
       "length": 1,
       "value": "1"
     },
